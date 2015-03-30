@@ -14,3 +14,22 @@
 Then reboot.
 
 Original link: http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/
+
+### 2. Configure proxy for apt-get
+
+```
+ - sudo gedit /etc/bash.bashrc    
+    - export HTTP_PROXY=http://username:password@proxyserver.net:port/
+    - export FTP_PROXY=http://username:password@proxyserver.net:port/
+ - sudo gedit /etc/apt/apt.conf.d/proxy    
+    - Acquire::http::Proxy “http*://usuario:password@direccion_del_proxy:puerto”;    
+    - Acquire::ftp::Proxy “ftp://usuario:password@direccion_del_proxy:puerto”;    
+ - sudo gedit /etc/apt/apt.conf    
+    - Acquire::http::proxy “http://usuario:password@direccion_del_proxy:puerto/”;    
+    - Acquire::https::proxy “https://usuario:password@direccion_del_proxy:puerto/”;    
+    - Acquire::ftp::proxy “ftp://usuario:password@direccion_del_proxy:puerto/”;    
+    - Acquire::socks::proxy “socks://usuario:password@direccion_del_proxy:puerto/”;    
+```   
+Then reboot.
+
+Original link: https://ubuntualways.wordpress.com/2012/12/11/como-usar-apt-get-y-el-resto-de-sistema-por-proxy/
