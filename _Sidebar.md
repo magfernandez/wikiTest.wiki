@@ -1,7 +1,7 @@
 # [Main][home]
-* [Linux tricks][linux]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+## * [Linux tricks][linux]
+## * [Technical documentation][techdocs]
+## * [User manual][usermanual]
 
 [home]: https://github.com/magfernandez/wikiTest/wiki
 [linux]: https://github.com/magfernandez/wikiTest/wiki/Linux
