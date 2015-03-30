@@ -19,16 +19,16 @@ Original link: http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/
 
 ```
  - sudo gedit /etc/bash.bashrc    
-    - export HTTP_PROXY=http://username:password@proxyserver.net:port/
-    - export FTP_PROXY=http://username:password@proxyserver.net:port/
+    - export HTTP_PROXY=http://usr:pass@proxy.net:port/
+    - export FTP_PROXY=http://usr:pass@proxy.net:port/
  - sudo gedit /etc/apt/apt.conf.d/proxy    
-    - Acquire::http::Proxy “http*://usuario:password@direccion_del_proxy:puerto”;    
-    - Acquire::ftp::Proxy “ftp://usuario:password@direccion_del_proxy:puerto”;    
+    - Acquire::http::Proxy “http*://usr:pass@proxy.net:port”;    
+    - Acquire::ftp::Proxy “ftp://usr:pass@proxy.net:port”;    
  - sudo gedit /etc/apt/apt.conf    
-    - Acquire::http::proxy “http://usuario:password@direccion_del_proxy:puerto/”;    
-    - Acquire::https::proxy “https://usuario:password@direccion_del_proxy:puerto/”;    
-    - Acquire::ftp::proxy “ftp://usuario:password@direccion_del_proxy:puerto/”;    
-    - Acquire::socks::proxy “socks://usuario:password@direccion_del_proxy:puerto/”;    
+    - Acquire::http::proxy “http://usr:pass@proxy.net:port/”;    
+    - Acquire::https::proxy “https://usr:pass@proxy.net:port/”;    
+    - Acquire::ftp::proxy “ftp://usr:pass@proxy.net:port/”;    
+    - Acquire::socks::proxy “socks://usr:pass@proxy.net:port/”;    
 ```   
 Then reboot.
 
