@@ -1,5 +1,5 @@
 # Interesting links
-* [Home][home]
+* [Linux tricks][linux]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
